@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.epgglobalone.com/es/implementacion-de-ia#webpage",
+      "url": "https://www.epgglobalone.com/es/implementacion-de-ia",
+      "name": "Implementación de IA y asistentes digitales - EPG Global ONE",
+      "description": "EPG Global ONE ayuda a las pequeñas empresas a usar la IA en ventas, atención al cliente y trabajo diario: asistentes digitales, capacitación del personal y talleres prácticos. Sur de Florida y en línea.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://www.epgglobalone.com/#website"
+      },
+      "about": {
+        "@id": "https://www.epgglobalone.com/es/implementacion-de-ia#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.epgglobalone.com/es/implementacion-de-ia#service",
+      "name": "Implementación de IA y asistentes digitales",
+      "description": "EPG Global ONE ayuda a las pequeñas empresas a usar la IA en ventas, atención al cliente y trabajo diario: asistentes digitales, capacitación del personal y talleres prácticos. Sur de Florida y en línea.",
+      "provider": {
+        "@type": "Organization",
+        "name": "EPG Global ONE",
+        "url": "https://www.epgglobalone.com"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "South Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide (online)"
+        }
+      ],
+      "availableLanguage": [
+        "English",
+        "Russian",
+        "Spanish"
+      ]
+    }
+  ]
+}

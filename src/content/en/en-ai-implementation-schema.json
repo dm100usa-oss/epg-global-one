@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.epgglobalone.com/en/ai-implementation#webpage",
+      "url": "https://www.epgglobalone.com/en/ai-implementation",
+      "name": "AI Implementation & Digital Assistants - EPG Global ONE",
+      "description": "EPG Global ONE helps small businesses use AI in sales, customer service and everyday work: digital assistants, staff training and hands-on workshops. South Florida and online.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.epgglobalone.com/#website"
+      },
+      "about": {
+        "@id": "https://www.epgglobalone.com/en/ai-implementation#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.epgglobalone.com/en/ai-implementation#service",
+      "name": "AI Implementation & Digital Assistants",
+      "description": "EPG Global ONE helps small businesses use AI in sales, customer service and everyday work: digital assistants, staff training and hands-on workshops. South Florida and online.",
+      "provider": {
+        "@type": "Organization",
+        "name": "EPG Global ONE",
+        "url": "https://www.epgglobalone.com"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "South Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide (online)"
+        }
+      ],
+      "availableLanguage": [
+        "English",
+        "Russian",
+        "Spanish"
+      ]
+    }
+  ]
+}

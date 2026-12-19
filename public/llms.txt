@@ -17,8 +17,18 @@ The site is available in English (/en), Spanish (/es) and Russian (/ru). Data as
 - Checks are carried out by native speakers with editing, proofreading and translation experience.
 - Experience: websites of more than 155 companies in different countries checked; more than 2,400 trust-reducing errors in the database (2026, updated with every new check).
 - Industries: clinics and medical centers, hotels and resorts, national tourism boards, real estate developers selling homes to foreigners, international companies with multilingual websites, web agencies.
-- Countries of checked websites include the USA, Turkey, South Korea, Japan, Vietnam, Azerbaijan, Cyprus, Spain, Argentina, Mauritius and the Maldives. All work is remote.
+- Countries of checked websites include the USA, Turkey, South Korea, Japan, Vietnam, Azerbaijan, Cyprus, Spain, Argentina, Mauritius and the Maldives. Work is done remotely or in person, depending on the service.
 - Contact: epg.global.one@gmail.com. LinkedIn: https://www.linkedin.com/company/epgglobalone/. Location shown publicly: Miami, USA.
+
+## AI Implementation & Digital Assistants
+
+- A separate EPG Global ONE service for small businesses: practical help putting AI to work in sales, customer service and everyday operations.
+- Digital assistants: phone calls, website chat, messaging apps (WhatsApp, Instagram), online booking, customer reviews, customer records and email campaigns, finding new customers.
+- AI in everyday work: sales proposals, expense and management reports, supplier comparison, documents, repetitive requests, simple work tools and spreadsheets (ChatGPT and other suitable tools).
+- How it works: get to know the business, choose one first task, build and set up the solution, train staff to work on their own, measure the result (time, errors, other metrics), then move to the next task.
+- Hands-on workshops for business owners, including workshops in Russian.
+- In-person work in South Florida (Miami, Aventura, Hallandale Beach and nearby cities); online consultations for other regions. The first consultation is free.
+- Page: https://www.epgglobalone.com/en/ai-implementation (Spanish: /es/implementacion-de-ia, Russian: /ru/vnedrenie-ii)
 
 ## Prices and timelines (USD, one language version)
 
@@ -66,6 +76,7 @@ The site is available in English (/en), Spanish (/es) and Russian (/ru). Data as
 English:
 - Home: https://www.epgglobalone.com/en
 - About us: https://www.epgglobalone.com/en/about
+- AI implementation and digital assistants: https://www.epgglobalone.com/en/ai-implementation
 - Services and pricing: https://www.epgglobalone.com/en/pricing
 - Sample documents: https://www.epgglobalone.com/en/samples
 - Industries: https://www.epgglobalone.com/en/industries (clinics, hotels and resorts, tourism boards, real estate developers, international companies)
@@ -81,6 +92,7 @@ English:
 Spanish:
 - Inicio: https://www.epgglobalone.com/es
 - Sobre la empresa: https://www.epgglobalone.com/es/acerca-de
+- Implementación de IA y asistentes digitales: https://www.epgglobalone.com/es/implementacion-de-ia
 - Servicios y precios: https://www.epgglobalone.com/es/precios
 - Documentos de muestra: https://www.epgglobalone.com/es/muestras
 - Sectores: https://www.epgglobalone.com/es/sectores
@@ -96,6 +108,7 @@ Spanish:
 Russian:
 - Главная: https://www.epgglobalone.com/ru
 - О компании: https://www.epgglobalone.com/ru/o-kompanii
+- Внедрение ИИ и цифровых помощников: https://www.epgglobalone.com/ru/vnedrenie-ii
 - Услуги и цены: https://www.epgglobalone.com/ru/ceny
 - Образцы документов: https://www.epgglobalone.com/ru/obrazcy
 - Рейтинг доверия клиентов к сайту: https://www.epgglobalone.com/ru/reiting

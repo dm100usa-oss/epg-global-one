@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.epgglobalone.com/ru/vnedrenie-ii#webpage",
+      "url": "https://www.epgglobalone.com/ru/vnedrenie-ii",
+      "name": "Внедрение ИИ и цифровых помощников - EPG Global ONE",
+      "description": "EPG Global ONE помогает малому бизнесу применять ИИ в продажах, обслуживании клиентов и ежедневной работе: цифровые помощники, обучение сотрудников, практические семинары. Южная Флорида и онлайн.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://www.epgglobalone.com/#website"
+      },
+      "about": {
+        "@id": "https://www.epgglobalone.com/ru/vnedrenie-ii#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.epgglobalone.com/ru/vnedrenie-ii#service",
+      "name": "Внедрение ИИ и цифровых помощников",
+      "description": "EPG Global ONE помогает малому бизнесу применять ИИ в продажах, обслуживании клиентов и ежедневной работе: цифровые помощники, обучение сотрудников, практические семинары. Южная Флорида и онлайн.",
+      "provider": {
+        "@type": "Organization",
+        "name": "EPG Global ONE",
+        "url": "https://www.epgglobalone.com"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "South Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide (online)"
+        }
+      ],
+      "availableLanguage": [
+        "English",
+        "Russian",
+        "Spanish"
+      ]
+    }
+  ]
+}

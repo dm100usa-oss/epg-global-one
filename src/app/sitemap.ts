@@ -24,6 +24,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { en: "https://www.epgglobalone.com/en", es: "https://www.epgglobalone.com/es", ru: "https://www.epgglobalone.com/ru" } },
     },
     {
+      url: "https://www.epgglobalone.com/en/ai-implementation",
+      lastModified: new Date("2026-12-19"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: { languages: { en: "https://www.epgglobalone.com/en/ai-implementation", es: "https://www.epgglobalone.com/es/implementacion-de-ia", ru: "https://www.epgglobalone.com/ru/vnedrenie-ii" } },
+    },
+    {
+      url: "https://www.epgglobalone.com/es/implementacion-de-ia",
+      lastModified: new Date("2026-12-19"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: { languages: { en: "https://www.epgglobalone.com/en/ai-implementation", es: "https://www.epgglobalone.com/es/implementacion-de-ia", ru: "https://www.epgglobalone.com/ru/vnedrenie-ii" } },
+    },
+    {
+      url: "https://www.epgglobalone.com/ru/vnedrenie-ii",
+      lastModified: new Date("2026-12-19"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: { languages: { en: "https://www.epgglobalone.com/en/ai-implementation", es: "https://www.epgglobalone.com/es/implementacion-de-ia", ru: "https://www.epgglobalone.com/ru/vnedrenie-ii" } },
+    },
+    {
       url: "https://www.epgglobalone.com/en/pricing",
       lastModified: new Date("2026-10-07"),
       changeFrequency: "monthly",
