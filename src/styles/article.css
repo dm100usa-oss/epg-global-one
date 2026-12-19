@@ -1,0 +1,7 @@
+.pg-article .tbl{overflow-x:auto;margin:18px 0 22px}
+.pg-article table{width:100%;border-collapse:collapse;font-size:16px}
+.pg-article th,.pg-article td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.pg-article th{background:var(--panel);color:var(--ink);font-weight:600}
+.pg-article td:nth-child(2),.pg-article th:nth-child(2){text-align:right;white-space:nowrap}
+.pg-article .doc-sec ol{padding-left:22px}
+.pg-article .doc-sec ol li,.pg-article .doc-sec ul li{margin:6px 0}

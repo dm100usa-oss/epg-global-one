@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.epgglobalone.com/en/ai-for-small-business#article",
+      "headline": "Artificial Intelligence for Small Businesses in 2027: Where to Start and How to Get Real Results",
+      "description": "How small businesses can start using AI: choose the first task, review the customer journey, estimate costs, measure results and train employees. A practical guide from EPG Global ONE.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://www.epgglobalone.com/en/ai-for-small-business",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Chumachkov",
+        "jobTitle": "CEO",
+        "worksFor": {
+          "@id": "https://www.epgglobalone.com/#org"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/dmitry-c/"
+        ]
+      },
+      "publisher": {
+        "@id": "https://www.epgglobalone.com/#org"
+      },
+      "about": [
+        "Artificial intelligence",
+        "Small business"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.epgglobalone.com/en"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI for Small Business: Where to Start",
+          "item": "https://www.epgglobalone.com/en/ai-for-small-business"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. How much does it cost to get started with AI for a small business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can start with a single task, such as preparing sales proposals or answering common customer questions. Some tools offer free versions. When choosing a paid solution, consider subscription fees, setup costs, integration with your existing systems, and employee training. I recommend testing the tool on a small task before committing to additional spending. The U.S. Small Business Administration (SBA) also recommends starting small."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. Do I need to hire a developer or an AI specialist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the task. For writing emails, preparing proposals, and analyzing small spreadsheets, an employee can use an existing AI tool. It is important to train employees to give clear instructions and verify the results. If you want to connect AI to your phone system, CRM, or booking software, you may need help from a specialist with setup and integration. Start by reviewing the systems your business already uses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. Can I trust AI to handle customer inquiries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can gradually delegate routine inquiries to AI. But first, I recommend testing how the assistant answers questions about your services, prices, and appointment availability. Make several test calls. Ask the same question in different ways, give the assistant a name that is difficult to pronounce, or try rescheduling an appointment. If your customers speak multiple languages, test each language separately. It is especially important to make sure complex inquiries reach a staff member promptly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4. Is it safe to share customer and business data with AI tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before using a service, find out what data it receives, where it stores that data, and who can access it. Review the terms of use, privacy settings, and data retention policies. For your first tests, use examples that do not contain real customer personal information. If your business handles medical, financial, or other sensitive information, review the requirements that apply to your business before sharing that data with an AI service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5. How can I tell whether AI is worth the investment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before implementation, record how much time and money the selected task currently requires. For example, if an employee spends 20 hours a month preparing proposals, compare that figure with the time needed after introducing AI. Include subscription fees, setup, ongoing support, and the time spent reviewing AI-generated work. If you use AI to handle calls, also compare the number of missed calls, appointments booked, and errors. After one month, you will have your first set of results to help you evaluate the investment."
+          }
+        }
+      ]
+    }
+  ]
+}

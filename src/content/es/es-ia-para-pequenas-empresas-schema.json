@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.epgglobalone.com/es/ia-para-pequenas-empresas#article",
+      "headline": "Inteligencia artificial para pequeñas empresas en 2027: por dónde empezar y cómo obtener resultados reales",
+      "description": "Cómo empezar a usar la IA en una pequeña empresa: elegir la primera tarea, revisar el recorrido del cliente, calcular costos, medir resultados y capacitar al personal. Guía práctica de EPG Global ONE.",
+      "inLanguage": "es",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://www.epgglobalone.com/es/ia-para-pequenas-empresas",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Chumachkov",
+        "jobTitle": "CEO",
+        "worksFor": {
+          "@id": "https://www.epgglobalone.com/#org"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/dmitry-c/"
+        ]
+      },
+      "publisher": {
+        "@id": "https://www.epgglobalone.com/#org"
+      },
+      "about": [
+        "Artificial intelligence",
+        "Small business"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.epgglobalone.com/es"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "IA para pequeñas empresas: por dónde empezar",
+          "item": "https://www.epgglobalone.com/es/ia-para-pequenas-empresas"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. ¿Cuánto cuesta empezar a usar IA en una pequeña empresa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puede empezar con una sola tarea, como preparar propuestas comerciales o responder preguntas frecuentes de los clientes. Algunas herramientas ofrecen versiones gratuitas. Si elige una solución de pago, tenga en cuenta el costo de la suscripción, la configuración, la integración con los sistemas que ya utiliza y la capacitación del personal. Recomiendo probar la herramienta con una tarea pequeña antes de asumir gastos adicionales. La Administración de Pequeñas Empresas de Estados Unidos (SBA) también recomienda empezar poco a poco."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. ¿Necesito contratar a un programador o a un especialista en IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la tarea. Para redactar correos electrónicos, preparar propuestas y analizar hojas de cálculo pequeñas, un empleado puede utilizar una herramienta de IA existente. Es importante capacitar al personal para que dé instrucciones claras y verifique los resultados. Si desea conectar la IA con su sistema telefónico, su CRM o su plataforma de citas, puede necesitar ayuda de un especialista para configurar e integrar los sistemas. Empiece por revisar los sistemas que su negocio ya utiliza."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. ¿Puedo confiar en la IA para atender a mis clientes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puede delegar poco a poco las consultas habituales a la IA. Sin embargo, primero recomiendo comprobar cómo responde el asistente a preguntas sobre sus servicios, precios y disponibilidad de citas. Haga varias llamadas de prueba. Formule la misma pregunta de distintas maneras, use un nombre difícil de pronunciar o intente cambiar una cita. Si sus clientes hablan varios idiomas, pruebe cada idioma por separado. Es especialmente importante asegurarse de que las solicitudes más complejas lleguen a un empleado a tiempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4. ¿Es seguro compartir datos de clientes y del negocio con herramientas de IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antes de utilizar un servicio, averigüe qué datos recibe, dónde los almacena y quién puede acceder a ellos. Revise los términos de uso, la configuración de privacidad y las políticas de retención de datos. Para las primeras pruebas, utilice ejemplos que no contengan datos personales reales de sus clientes. Si su negocio maneja información médica, financiera u otros datos sensibles, revise los requisitos aplicables a su empresa antes de compartir esa información con un servicio de IA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5. ¿Cómo puedo saber si la IA vale la inversión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antes de implementar la solución, registre cuánto tiempo y dinero requiere actualmente la tarea elegida. Por ejemplo, si un empleado dedica 20 horas al mes a preparar propuestas, compare esa cifra con el tiempo que necesita después de incorporar la IA. Incluya el costo de la suscripción, la configuración, el soporte continuo y el tiempo dedicado a revisar el trabajo generado por la IA. Si utiliza IA para atender llamadas, compare también el número de llamadas perdidas, las citas programadas y los errores. Después de un mes, tendrá sus primeros resultados para evaluar la inversión."
+          }
+        }
+      ]
+    }
+  ]
+}

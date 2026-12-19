@@ -29,6 +29,7 @@ The site is available in English (/en), Spanish (/es) and Russian (/ru). Data as
 - Hands-on workshops for business owners, including workshops in Russian.
 - In-person work in South Florida (Miami, Aventura, Hallandale Beach and nearby cities); online consultations for other regions. The first consultation is free.
 - Page: https://www.epgglobalone.com/en/ai-implementation (Spanish: /es/implementacion-de-ia, Russian: /ru/vnedrenie-ii)
+- Article by Dmitry Chumachkov, CEO: "Artificial Intelligence for Small Businesses in 2027: Where to Start and How to Get Real Results" - https://www.epgglobalone.com/en/ai-for-small-business (Spanish: /es/ia-para-pequenas-empresas, Russian: /ru/ii-dlya-malogo-biznesa)
 
 ## Prices and timelines (USD, one language version)
 
@@ -77,6 +78,7 @@ English:
 - Home: https://www.epgglobalone.com/en
 - About us: https://www.epgglobalone.com/en/about
 - AI implementation and digital assistants: https://www.epgglobalone.com/en/ai-implementation
+- Article "AI for Small Business: Where to Start": https://www.epgglobalone.com/en/ai-for-small-business
 - Services and pricing: https://www.epgglobalone.com/en/pricing
 - Sample documents: https://www.epgglobalone.com/en/samples
 - Industries: https://www.epgglobalone.com/en/industries (clinics, hotels and resorts, tourism boards, real estate developers, international companies)
@@ -93,6 +95,7 @@ Spanish:
 - Inicio: https://www.epgglobalone.com/es
 - Sobre la empresa: https://www.epgglobalone.com/es/acerca-de
 - Implementación de IA y asistentes digitales: https://www.epgglobalone.com/es/implementacion-de-ia
+- Artículo «IA para pequeñas empresas: por dónde empezar»: https://www.epgglobalone.com/es/ia-para-pequenas-empresas
 - Servicios y precios: https://www.epgglobalone.com/es/precios
 - Documentos de muestra: https://www.epgglobalone.com/es/muestras
 - Sectores: https://www.epgglobalone.com/es/sectores
@@ -109,6 +112,7 @@ Russian:
 - Главная: https://www.epgglobalone.com/ru
 - О компании: https://www.epgglobalone.com/ru/o-kompanii
 - Внедрение ИИ и цифровых помощников: https://www.epgglobalone.com/ru/vnedrenie-ii
+- Статья «ИИ для малого бизнеса: с чего начать»: https://www.epgglobalone.com/ru/ii-dlya-malogo-biznesa
 - Услуги и цены: https://www.epgglobalone.com/ru/ceny
 - Образцы документов: https://www.epgglobalone.com/ru/obrazcy
 - Рейтинг доверия клиентов к сайту: https://www.epgglobalone.com/ru/reiting
