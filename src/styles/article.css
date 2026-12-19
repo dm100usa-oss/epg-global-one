@@ -5,3 +5,8 @@
 .pg-article td:nth-child(2),.pg-article th:nth-child(2){text-align:right;white-space:nowrap}
 .pg-article .doc-sec ol{padding-left:22px}
 .pg-article .doc-sec ol li,.pg-article .doc-sec ul li{margin:6px 0}
+.pg-article .doc-sec h3{margin:30px 0 10px}
+.pg-article .doc-sec h2+h3{margin-top:18px}
+.pg-article .doc-sec h2{margin-bottom:16px}
+.pg-article .doc-sec p{margin:0 0 14px}
+.pg-article .doc-sec ul,.pg-article .doc-sec ol{margin:6px 0 18px}
